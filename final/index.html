@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08151e">
+  <title>双面戏 · 梨园武斗</title>
+  <link rel="stylesheet" href="play.css">
+  <link rel="icon" href="../art/crest.svg" type="image/svg+xml">
+  <script src="../art/launch.js" defer></script>
+  <script src="../vendor/phaser.min.js"></script>
+  <script type="module" src="main.mjs"></script>
+</head>
+<body>
+  <main id="frame" aria-label="双面戏">
+    <section id="stage" aria-label="戏台"></section>
+    <div id="ui">
+      <nav id="top" aria-label="演出控制">
+        <div class="rail">
+          <button id="back" type="button" class="dark" hidden>‹ 返回戏台</button>
+          <button id="guide" aria-label="招式谱" title="招式谱" type="button" class="dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></svg>招式谱</button>
+        </div>
+        <div class="rail">
+          <button id="pause" type="button" class="dark" hidden>暂停</button>
+          <button id="sound" type="button" class="round" aria-label="音效" aria-pressed="true" title="音效"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9H7L13 4V20L7 15H3Z"/><path class="on" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/><path class="off" d="M16 9L22 15M16 15L22 9"/></svg></button>
+          <button id="settings" type="button" class="round" aria-label="设置" title="设置"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6H10M14 6H21M3 12H5M9 12H21M3 18H14M18 18H21"/><circle cx="12" cy="6" r="2"/><circle cx="7" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg></button>
+        </div>
+      </nav>
+      <section id="home">
+        <h1 class="sr">双面戏</h1>
+        <div class="overline" aria-hidden="true">梨 园 武 斗</div>
+        <div id="menu" aria-label="选择玩法">
+          <button class="lacquer" data-mode="train"><span>拆招训练</span><kbd>1</kbd></button>
+          <button class="lacquer main" data-mode="fight"><span>登台对战</span><kbd>2</kbd></button>
+          <button class="lacquer" data-mode="mirror"><span>镜像挑战</span><kbd>3</kbd></button>
+        </div>
+        <div id="hint">方向键移动　·　Q 快手　 H 长棍　 P 亮相</div>
+      </section>
+      <section id="hud" hidden></section>
+      <section id="panel" hidden></section>
+      <div id="notice" aria-live="polite" class="sr"></div>
+    </div>
+    <dialog id="dialog"></dialog>
+    <div id="boot" role="status">正在搭台…<noscript>请允许本地 JavaScript 运行。</noscript></div>
+  </main>
+</body>
+</html>

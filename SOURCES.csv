@@ -1,0 +1,58 @@
+path,author,origin,version,license,notice,sha256
+.gitattributes,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,3f8104273f1d6b7135ea912798816736d3595282d4fec6464364ef4deed64b36
+AGENT_PLAY.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,c27960a8baf8b4a1acbb60cec181b8239f09207020ec418a7cc3dc7720d74115
+ENVIRONMENT.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,6c63dd5212c7f02b7dde7f9c1a5780da2a63e0172741a010c73e4f664821b1c1
+LICENSES/EventEmitter3.txt,Arnout Kazemier,https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.4.tgz#package/LICENSE,5.0.4,MIT,LICENSES/EventEmitter3.txt,3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf
+LICENSES/Original.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,d09c65712e141993231cab2d58dae68d326106bad451c95b8d086253aa531c4c
+LICENSES/Phaser.txt,Richard Davey and Phaser Studio Inc.,https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz#package/LICENSE.md,3.90.0,MIT,LICENSES/Phaser.txt,080f3d5539e766bb556df5b8e86c4f5d581ece35c692b80956ca352b84d29134
+README.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,ab570b607dbb5adf4beea2a1373b98057bc8fd25891b3ef8ad9fb765969a4320
+REQUIREMENTS.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,09edf53c9e0694afe6a27e6f406122d18b79b83d31e3434b1f3007b95900e33a
+STARTER.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,fa7687a0e35516f666b2f42c7d6c3d74d9ed7d20ebf6b68e7ec55eb8c08e6db4
+TRACE.csv,双面戏项目组（AI 辅助）,本题验收映射与可重复的实测结果,1.0,Original-Commission,LICENSES/Original.md,2e59247863258979380e6db4e82d11f867d12621b31aaaab5d80f0529ef36fe7
+TwinMasks-Starter-1.0.zip,双面戏项目组及随附依赖的署名作者,由 make_starter.py 导出的独立包，档内逐件登记，包含本地引擎许可,1.0,Mixed-See-Inside,LICENSES/Original.md|LICENSES/Phaser.txt|LICENSES/EventEmitter3.txt,cab12807cffc1118f51cc96864075dfead9b62ef1bc1029dc1fd95356961f536
+art/brush.mjs,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,2b40f3823b81fa1f7c450a60d046ba43b4aaa0f00a44a507f5c8ac9ce92a065e
+art/crest.svg,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,4ebacaf6f8ea7bbf9d9a7a610e8480085690b605eac4214379f7bca8fc596c1d
+art/launch.js,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,98eacfd8f78958a00262ec597532ad57f56dd5f5a57ed88e425a5d6aa3f659eb
+art/masks.mjs,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,4447f7f8eb8a15c8b587f25a640c733939d87df91645c7dd4d15107a4f574196
+art/players.mjs,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,dcf951d5055a43712212f9513d6e51ca9d797a0df67d07ccdf7d3847288e5a04
+art/scene.mjs,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,7bd2e1a0362240cc8b1eae0ebdc0f63a5f016d9fdb3cc84abb84e01f64c88949
+art/stage.mjs,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,c6fcb206b9dc004e93d5c711cdc49c0e2cfd30ac6116ea7f20c8099f46ec9a45
+art/title.mjs,双面戏项目组（AI 辅助）,本题原创绘图指令及场景代码，不含商用图像和外链字体,1.0,Original-Commission,LICENSES/Original.md,e7928134bfb3da6cf7ec671d851f4f88dfb762bc98a07776ea3ad8cee2aa00f8
+design/AI_WORK.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,e803204a1a6652589afa44d191b8e0334aa9b789cd9c0227f0a6bf08b84f0bdd
+design/CHANGES.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,ce1c46bbabed7412bc4d52d5fb46624e67cd30fef80917298604b4525c3e2072
+design/PLAYTEST.md,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,3f107b40a971e51715abc19bdae3935e24cd4c7919a385af4f214f208cb3b202
+evidence/exchanges.json,双面戏项目组（AI 辅助）,本题合成输入与规则，由 tests/evidence.mjs 按实际测试逐步导出,1.0,Original-Commission,LICENSES/Original.md,94f9750000b68c7555a3d7cb6541d439ff83409fa5b91c7b29bc9a70e8d868db
+evidence/grid.csv,双面戏项目组（AI 辅助）,本题合成输入与规则，由 tests/evidence.mjs 按实际测试逐步导出,1.0,Original-Commission,LICENSES/Original.md,3eef60d9c4ca6da3cdfe0cc7147c060bedc393913623dc4a102daba4ef2130e7
+evidence/last-frame.png,双面戏项目组（AI 辅助）,本题参考成品，由本地浏览器直接渲染的界面截图,1.0,Original-Commission,LICENSES/Original.md,748f2a920471ff53bc559f8ec3b21a9f7f2db46a1163c1942543267f6727d3d6
+evidence/match.json,双面戏项目组（AI 辅助）,本题合成输入与规则，由 tests/evidence.mjs 按实际测试逐步导出,1.0,Original-Commission,LICENSES/Original.md,0af327dbaedcdc1cc45fc6ee1ce334fdcaacbd3258b985d2e6f3716fb3f60e1b
+evidence/mirror.json,双面戏项目组（AI 辅助）,本题合成输入与规则，由 tests/evidence.mjs 按实际测试逐步导出,1.0,Original-Commission,LICENSES/Original.md,cd655ed2400b11b20d212fe8714a98fd9161860361ea28591f05f983cc984c69
+evidence/stage.png,双面戏项目组（AI 辅助）,本题参考成品，由本地浏览器直接渲染的界面截图,1.0,Original-Commission,LICENSES/Original.md,2651412c336de84a58a54393fd1cd1b5d0711cf3f98e102a3565a3abf16304f3
+final/engine.mjs,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,8ae20bdf42d70da40f4578bb597a10c5916384b8a6350a4979cf4ac0f8d9cf21
+final/index.html,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,e0be79ce1d4fd7d21385de078b60523bded46b343818a25a6dae24231c3a4d4a
+final/layout.mjs,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,766f0a5adb27f287fad9e734bb6fa94013f27b851d6db679210ad03b5ddf59e6
+final/main.mjs,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,06963c6c2d4105ce5b138d286cd988e66ad9f9d44942d8e0778d916ee1a72be1
+final/modes.mjs,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,324bfd5a0ee77623dd22e04001443d0b0be8cf9f237f43063ebb79b6e507c69e
+final/play.css,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,33cb2769b4cdff388fd19f454b03c0f918265a75090540cf9d83d9c9735f4b08
+final/sound.mjs,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,ee879d02b52a07f485f30ad95f18943a69415b4afdb91842bf73064f21337979
+final/view.mjs,双面戏项目组（AI 辅助）,本题原创参考实现，含独立编写的短时程序音效,1.0,Original-Commission,LICENSES/Original.md,24596f50cf0f3f7a6a88dbf4d41bca382cb0b624794a08262b7f45b98ff9416c
+fixtures/exchanges.json,双面戏项目组（AI 辅助）,本题手算交锋输入与期望结果,1.0,Original-Commission,LICENSES/Original.md,5ab3bc0a1a50802ec493d6091ab87f920666af6f3500f4810d3f00978255352e
+make_starter.py,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,a8cab5c955e4e49df66cd9b14e8446a5213eb4e6a78aa4c025f7baabf8c935f9
+serve.mjs,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,fd97b2034db005e208f0c1b434fde271bcad0bb6a58d9f259534e46cb1504603
+starter/app.mjs,双面戏项目组（AI 辅助）,本题原创作答脚手架与木牌占位,1.0,Original-Commission,LICENSES/Original.md,2b2cd901d179a56dcbc60ba3fdfe0422ba2a359c014b5b7effd1910863aceb4f
+starter/engine.mjs,双面戏项目组（AI 辅助）,本题原创作答脚手架与木牌占位,1.0,Original-Commission,LICENSES/Original.md,7d255e64404af7f9c723e0458e1154a2cf01e39e5fb83a1f5b399c240a226e5d
+starter/index.html,双面戏项目组（AI 辅助）,本题原创作答脚手架与木牌占位,1.0,Original-Commission,LICENSES/Original.md,78819b972cc6a88eadb9a6f8b442bef27f6c88dc68f218a20ff2269d06ac297a
+starter/starter.css,双面戏项目组（AI 辅助）,本题原创作答脚手架与木牌占位,1.0,Original-Commission,LICENSES/Original.md,e40cf8022dd04214b8ad4c40c55f847f80c78795e7c246bd5fd346242663f9a1
+tests/browser.html,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,efe8c325ebc45ac1eaf8fd1eb74d213739c1ac66711f83bc1d8ec4c1a3998be0
+tests/browser.mjs,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,4c20b11e68707c3537cd11f88807ca811ecb4d13919dafa13017e072a9ec9cbe
+tests/chromium.mjs,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,2181437b77199d2b2f00b5da70ff267b977c2cb4725d2fea886f9b2a7563b47e
+tests/core.mjs,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,71bc2c78b732e0d470f954f9c83979746731a6ea72768d3a724dec31dd4c7188
+tests/evidence.mjs,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,1f456e435274a71b9fda03ed5a0ff4eca9aea62110f324dceca7f00e577c3966
+tests/grid.mjs,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,6016f9ec3051d6634c5d6954ca894e573629efd3e47733a03992f13a4bced72b
+tests/mutations.py,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,81608f8275d8d828b0c3a1d793702e0d148ee18b385a6e53ec2964aa94c4809b
+tests/oracle.mjs,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,4a88ba56e8fc19b0e0d153b963f8d232b7e131674dc69ee4cd2439a03f78b40c
+tests/scene.html,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,eb47d25aec97607934dd5f9b314b9c078b73be1aeb1553859ec6276cbae3b334
+tests/scene.mjs,双面戏项目组（AI 辅助）,本题独立编写的验证与复现程序,1.0,Original-Commission,LICENSES/Original.md,fef64e0b1ca0d014f557bf2e68d045a448e9e453da6427c8aee9c731c8cdec6c
+vendor/Contains.cjs,Richard Davey and Phaser Studio Inc.,https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz#package/src/geom/rectangle/Contains.js,3.90.0,MIT,LICENSES/Phaser.txt,43cf63cd45f9b22a73251d9c1514bbe8282fa2426ec28810d1ec9cbec87f673e
+vendor/phaser.min.js,Richard Davey and Phaser Studio Inc.,https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz#package/dist/phaser.min.js,3.90.0,MIT,LICENSES/Phaser.txt|LICENSES/EventEmitter3.txt,e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7
+verify.mjs,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,2ef58a54dfb7af83b800cac927db32fe1b5c8eadc1dec1e73e86566122c2c08f
+verify_sources.py,双面戏项目组（AI 辅助）,本题原创说明、构建或授权资料,1.0,Original-Commission,LICENSES/Original.md,15bee01e8b99bd40b5eb8b5a0e47907113b63a8318cd278b8486036f279bd113

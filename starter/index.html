@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>双面戏 · 起始工程</title>
+  <link rel="icon" href="../art/crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="starter.css">
+  <script src="../art/launch.js" defer></script>
+  <script src="../vendor/phaser.min.js"></script>
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<main>
+  <header><span>双面戏</span>起始工程　·　排练场</header>
+  <div id="stage" aria-label="棋格戏台"></div>
+  <div class="banner"><strong>先让两位武生动起来</strong><p>选择甲或乙，按方向键试站位。攻防指令只记录输入，判招与回放留给你完成。</p></div>
+  <section>
+    <output id="readout" aria-live="polite"></output>
+    <div class="pad">
+      <button data-key="Tab" id="who">切换角色</button>
+      <button data-key="L">← 左移</button><button data-key="R">右移 →</button>
+      <button data-key="Q">Q 快手</button><button data-key="H">H 长棍</button><button data-key="P">P 亮相</button>
+      <button data-key="reset">重新排练</button>
+    </div>
+  </section>
+  <div id="boot" role="status">正在搭台…</div>
+</main>
+</body></html>

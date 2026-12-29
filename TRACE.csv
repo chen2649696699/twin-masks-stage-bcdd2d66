@@ -1,0 +1,7 @@
+requirement,test,points,action,expected,observed,evidence
+R1,T1,15,两格互击→三格单中→双方倒地,9步 1:2 / 1:4 / 0:0,9步 1:2 / 1:4 / 0:0,evidence/exchanges.json
+R2,T2,20,第7步P→第6步P→第9步P→甲空拍乙第7步P,9步 2:4 / 4:2 / 2:4 / dry 4:4,9步 2:4 / 4:2 / 2:4 / dry 4:4,evidence/exchanges.json
+R3,T3,15,第9至14步再倒回第9步,4 3 2 1 0 0 / 逻辑时钟10 / 1:2→1:2→1:2,4 3 2 1 0 0 / 逻辑时钟10 / 1:2→1:2→1:2,evidence/exchanges.json
+R4,T4,20,全格枚举 单中/无命中/防反/互击/双倒及旧框,5616 2096/3224/240/56/14 旧框偏差840,5616 2096/3224/240/56/14 旧框偏差840,evidence/grid.csv
+R5,T5,15,身份交换+时间平移及渲染帧率复演,5616 对称 30/60/120 同步,5616 对称 30/60/120 同步,evidence/grid.csv|evidence/match.json
+R6,T6,15,训练→整局→左右互击与末帧防反→重试,固定输入甲胜 2 种解法 4 次过台,固定输入甲胜 2 种解法 4 次过台,evidence/match.json|evidence/mirror.json

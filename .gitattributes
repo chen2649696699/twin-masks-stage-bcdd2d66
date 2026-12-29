@@ -1,0 +1,2 @@
+# Source inventory covers exact upstream bytes, even for prebuilt vendor files.
+* -text

@@ -1,0 +1,9 @@
+[
+  { "id":"T1a", "preset":"trade", "event":[9,1,2,"trade"] },
+  { "id":"T1b", "preset":"reach", "event":[9,1,4,"hit"] },
+  { "id":"T1c", "preset":"draw", "event":[9,0,0,"trade"] },
+  { "id":"T2a", "preset":"last", "event":[9,2,4,"riposte"] },
+  { "id":"T2b", "preset":"early", "event":[9,4,2,"hit"] },
+  { "id":"T2c", "preset":"last", "change":{"atB":9}, "event":[9,2,4,"riposte"] },
+  { "id":"T2d", "preset":"last", "change":{"moveA":"-"}, "event":[-1,4,4,"dry"] }
+]
